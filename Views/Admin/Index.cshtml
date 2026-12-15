@@ -1,0 +1,80 @@
+﻿@{
+    ViewData["Title"] = "Admin Dashboard";
+}
+
+<div class="container-fluid mt-3">
+
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <div>
+            <h1>Admin Dashboard</h1>
+            <p class="text-muted">
+                Welcome back! Here's what's happening in FindIt.
+            </p>
+        </div>
+
+        <a asp-controller="Items"
+           asp-action="Create"
+           class="btn btn-primary">
+            + Add New Item
+        </a>
+    </div>
+
+    <!-- Statistics -->
+    <div class="row g-4 mb-5">
+
+        <div class="col-md-4">
+            <div class="card dashboard-card">
+                <div class="card-body">
+                    <p class="text-muted mb-2">Total Items</p>
+                    <h2 class="fw-bold">@ViewBag.TotalItems</h2>
+                    <p class="mb-0">All registered items</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card dashboard-card">
+                <div class="card-body">
+                    <p class="text-muted mb-2">Lost Items</p>
+                    <h2 class="fw-bold text-danger">@ViewBag.LostItems</h2>
+                    <p class="mb-0">Items reported as lost</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card dashboard-card">
+                <div class="card-body">
+                    <p class="text-muted mb-2">Found Items</p>
+                    <h2 class="fw-bold text-success">@ViewBag.FoundItems</h2>
+                    <p class="mb-0">Items that have been found</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Management -->
+    <div class="card">
+        <div class="card-body">
+            <h4 class="fw-bold mb-3">Management</h4>
+
+            <p class="text-muted">
+                Manage all lost and found items in the system.
+            </p>
+
+            <a asp-controller="Items"
+               asp-action="Index"
+               class="btn btn-dark">
+                Manage Items
+            </a>
+
+            <a asp-controller="Items"
+               asp-action="Create"
+               class="btn btn-primary ms-2">
+                Add New Item
+            </a>
+        </div>
+    </div>
+
+</div>

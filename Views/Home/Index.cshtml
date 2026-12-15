@@ -1,0 +1,53 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<section class="hero-section">
+    <div class="hero-content">
+        <span class="hero-label">WELCOME TO FINDIT</span>
+
+        <h1>
+            Lost Something?
+            <span>Find It Here.</span>
+        </h1>
+
+        <p>
+            FindIt helps you keep track of lost and found items.
+            A simple and organized way to reconnect people with their belongings.
+        </p>
+
+        <div class="hero-actions">
+            <a asp-controller="Account"
+               asp-action="Login"
+               class="btn btn-primary">
+                Login
+            </a>
+
+            <a asp-controller="Account"
+               asp-action="Register"
+               class="btn btn-outline-primary">
+                Create Account
+            </a>
+        </div>
+    </div>
+</section>
+
+<section class="features-section">
+    <div class="feature-card">
+        <div class="feature-icon">🔍</div>
+        <h3>Search Items</h3>
+        <p>Browse lost and found items in one organized place.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">📦</div>
+        <h3>Item Management</h3>
+        <p>Keep item information organized and easy to access.</p>
+    </div>
+
+    <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>Reconnect</h3>
+        <p>Help belongings find their way back to their owners.</p>
+    </div>
+</section>
